@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="tests" thread-count="2">
+
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+    <!-- Chrome Execution -->
+    <test name="Chrome Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.AddToCart_Test"/>
+            <class name="tests.Homepage_sauceDemo"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.ToggleItemsTest"/>
+        </classes>
+    </test>
+
+    <!-- Safari Execution -->
+<!--    <test name="Safari Tests">-->
+<!--        <parameter name="browser" value="safari"/>-->
+<!--        <classes>-->
+<!--            <class name="tests.AddToCart_Test"/>-->
+<!--            <class name="tests.Homepage_sauceDemo"/>-->
+<!--            <class name="tests.LoginTest"/>-->
+<!--            <class name="tests.ToggleItemsTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+</suite>
